@@ -1,0 +1,124 @@
+.module-header {
+    margin-top: 20px;
+    margin-bottom: 25px;
+}
+
+.module-header .back-btn {
+    background: var(--card-background);
+    border: 1px solid var(--border);
+    padding: 10px;
+    border-radius: 12px;
+    cursor: pointer;
+    color: var(--text-color);
+    transition: background 0.2s;
+}
+
+.module-header .back-btn:hover {
+    background: #e9ecef;
+}
+
+/* Tarjeta de título del módulo (Módulo de votación) */
+.module-card {
+    height: 150px; /* Altura para el efecto visual */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    border-radius: 18px;
+    background: #212529; /* Fondo oscuro (Negro) */
+    color: #ffffff;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    margin-bottom: 30px;
+    border: none;
+}
+
+.module-card h2 {
+    font-size: 28px;
+    font-weight: 700;
+}
+
+/* Listado de votaciones */
+.vote-list {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.vote-item {
+    display: flex;
+    align-items: center;
+    padding: 10px 0;
+    cursor: pointer; /* Indica que es clickeable */
+}
+
+.vote-item:hover {
+    background-color: #fcfcfc;
+}
+
+.icon-cube {
+    width: 48px;
+    height: 48px;
+    background: #007bff40; /* Color primario con transparencia para el cubo */
+    border-radius: 8px;
+    margin-right: 15px;
+    flex-shrink: 0;
+    /* Efecto 3D simple (opcional) */
+    transform: rotateX(10deg) rotateY(10deg); 
+}
+
+.vote-item .details {
+    flex-grow: 1;
+}
+
+.vote-item .title {
+    font-weight: 600;
+    font-size: 16px;
+}
+
+/* Badges de Estado */
+.status-badge {
+    padding: 4px 10px;
+    border-radius: 15px;
+    font-size: 13px;
+    font-weight: 600;
+    text-transform: uppercase;
+    flex-shrink: 0;
+}
+
+.status-badge.pendiente {
+    color: #ffc107; /* Amarillo */
+}
+
+.status-badge.activa {
+    color: #28a745; /* Verde */
+}
+
+.status-badge.finalizada {
+    color: var(--muted);
+    font-weight: 500;
+}
+
+/* Añade esto a tu style.css (o dashboard.css) */
+
+.vote-link {
+    display: flex; /* Asegura que el enlace se comporte como el contenedor flex del <li> */
+    align-items: center;
+    justify-content: space-between;
+    text-decoration: none; /* Elimina el subrayado por defecto */
+    color: var(--text-color); /* Hereda el color de texto normal */
+    width: 100%; /* Asegura que ocupe todo el ancho del <li> */
+}
+
+/* Ajusta el padding en el LI si lo tenías directamente ahí */
+.vote-item {
+    /* Quitamos el padding si lo habías puesto para que solo el enlace lo gestione */
+    padding: 0; 
+}
+
+/* El ítem debe tener un padding si el enlace no lo tiene */
+.vote-item a {
+    padding: 10px 0; /* Asegura el espaciado interno */
+}
